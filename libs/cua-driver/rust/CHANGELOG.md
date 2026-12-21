@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.82.2](https://github.com/trycua/cua/compare/cua-driver-rs-v0.82.1...cua-driver-rs-v0.82.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **cua-driver:** keep live session browsers when the implicit transport session idles out ([#9924](https://github.com/trycua/cua/issues/9924)) ([adcbf99](https://github.com/trycua/cua/commit/adcbf9947851fed6cc2b0a8b07e2ec85e4eacf26))
+
 ## [0.82.1](https://github.com/trycua/cua/compare/cua-driver-rs-v0.82.0...cua-driver-rs-v0.82.1) (2026-12-21)
 
 
